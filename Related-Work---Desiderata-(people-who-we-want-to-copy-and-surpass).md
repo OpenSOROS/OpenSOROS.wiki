@@ -1,0 +1,1 @@
+We are not the first people to think about applying Analytics to social media and politics. This is a page to compile previous attempts to do this.
